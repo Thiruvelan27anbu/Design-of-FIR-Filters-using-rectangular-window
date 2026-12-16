@@ -39,6 +39,13 @@ xlabel( ' Normalized Digital Frequency W' );
 ylabel( 'Magnitude in dB');
 title('Frequency Response of FIR LPF using Rectangular Window');
 
+## calculation 
+<img width="958" height="1600" alt="image" src="https://github.com/user-attachments/assets/a67f5df0-25b8-47f4-a8a5-cefb17f303ba" />
+<img width="719" height="1454" alt="image" src="https://github.com/user-attachments/assets/a716baf7-5dc6-4f26-b2c4-a164469d3a5e" />
+<img width="871" height="1600" alt="image" src="https://github.com/user-attachments/assets/be861cdb-64cb-4d62-9831-507f74770332" />
+
+
+
 # OUTPUT: 
 <img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/b85bbc15-73cb-4728-9acb-46bfe7b102e4" />
 
@@ -102,6 +109,12 @@ xlabel('Normalized Digital Frequency W');
 ylabel('Magnitude in dB');
 title('Frequency Response of FIR LPF using Rectangular Window');
 
+#calculation
+
+
+<img width="759" height="1359" alt="image" src="https://github.com/user-attachments/assets/4bc3559d-68f4-42b8-b2d1-41c3183354b8" />
+
+<img width="924" height="1600" alt="image" src="https://github.com/user-attachments/assets/f49e375f-2cb9-4b30-9a20-e52e89df3471" />
 
 
 # OUTPUT: 
@@ -168,6 +181,10 @@ xlabel('Normalized Digital Frequency W');
 ylabel('Magnitude in dB');
 title('Frequency Response of FIR BPF using Rectangular Window');
 
+## calculation
+
+
+<img width="915" height="1600" alt="image" src="https://github.com/user-attachments/assets/41c94b2c-247e-4b55-8661-c840869d511b" />
 
 
 # OUTPUT: 
@@ -234,6 +251,9 @@ xlabel('Normalized Digital Frequency W');
 ylabel('Magnitude in dB');
 title('Frequency Response of FIR BSF using Rectangular Window');
 
+## calculation
+
+<img width="1125" height="1600" alt="image" src="https://github.com/user-attachments/assets/88c9921d-9df9-48a4-b8dc-e32940ca711e" />
 
 
 # OUTPUT: 
