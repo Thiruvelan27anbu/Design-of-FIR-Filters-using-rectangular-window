@@ -119,6 +119,7 @@ title('Frequency Response of FIR LPF using Rectangular Window');
 
 # OUTPUT: 
 
+<img width="735" height="687" alt="image" src="https://github.com/user-attachments/assets/bfe35358-c8f3-4b2a-a831-4307664cd228" />
 
 
 
